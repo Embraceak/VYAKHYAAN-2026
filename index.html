@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <base target="_top">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Lexend', sans-serif;
+    }
+  </style>
+</head>
+
+<body class="bg-orange-50 p-4">
+
+  <div id="app" class="max-w-2xl mx-auto">
+
+    <!-- FORM PAGE -->
+    <div id="formPage" class="bg-white rounded-2xl shadow-lg overflow-hidden">
+
+      <!-- TOP BANNER -->
+      <div class="bg-orange-600 text-white p-6 text-center">
+        <h1 class="text-4xl font-bold">VYAKHYAAN 2026</h1>
+        <p class="text-base mt-2">
+          Nation Building • Leadership • Enterprise • India and the Evolving Global Order
+        </p>
+        <p class="mt-3 text-base">
+          You are invited to an Exclusive Leadership Dialogue
+        </p>
+      </div>
+
+      <!-- SPEAKER SECTION -->
+      <div class="p-6 flex gap-4 items-center border-b">
+        <img src="https://i.ibb.co/RGLTzKGc/Spkr.png" alt="Speaker" class="rounded-xl w-24 h-24 object-cover">
+        <div>
+          <h2 class="text-xl font-bold text-orange-600">Dattatreya Hosabale Ji</h2>
+          <p class="text-sm text-gray-600">Sarkaryavah, RSS</p>
+          <p class="text-sm text-gray-500 mt-1">
+            A respected Indian thought leader and speaker known for cultural and national discourse.
+          </p>
+        </div>
+      </div>
+
+      <!-- EVENT DETAILS -->
+      <div class="p-6 border-b">
+
+        <div class="space-y-4">
+
+          <!-- DATE -->
+          <div class="flex items-center gap-4">
+            <div class="bg-orange-100 w-14 h-14 flex items-center justify-center rounded-full">
+              <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-orange-600" fill="none" viewBox="0 0 24 24"
+                stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                  d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" />
+              </svg>
+            </div>
+
+            <div>
+              <p class="font-semibold text-base">Date</p>
+              <p class="text-gray-600">Saturday, 9th May 2026</p>
+            </div>
+          </div>
+
+          <!-- TIME -->
+          <div class="flex items-center gap-4">
+            <div class="bg-orange-100 w-14 h-14 flex items-center justify-center rounded-full">
+              <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-orange-600" fill="none" viewBox="0 0 24 24"
+                stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                  d="M12 8v4l3 3m9-3a9 9 0 11-18 0 9 9 0 0118 0z" />
+              </svg>
+            </div>
+
+            <div>
+              <p class="font-semibold text-base">Timings</p>
+              <p class="text-gray-600">4:00 PM – 7:30 PM</p>
+            </div>
+          </div>
+
+          <!-- LOCATION -->
+          <div class="flex items-center gap-4">
+            <div class="bg-orange-100 w-14 h-14 flex items-center justify-center rounded-full">
+              <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-orange-600" fill="none" viewBox="0 0 24 24"
+                stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                  d="M17.657 16.657L13.414 20.9a2 2 0 01-2.828 0l-4.243-4.243a8 8 0 1111.314 0z" />
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                  d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+              </svg>
+            </div>
+
+            <div>
+              <p class="font-semibold text-base">Location</p>
+              <p class="text-gray-600">
+                Ashok Singhal Auditorium,<br>
+          Sadhna Bhavan Keshav Kunj,<br>
+          New Delhi
+              </p>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+
+      <!-- FORM -->
+      <div class="p-6">
+        <form id="form" class="space-y-4 text-base">
+
+          <input name="name" required placeholder="Full Name *" class="w-full border p-3 rounded-lg">
+
+          <input name="mobile" id="mobile" maxlength="10" placeholder="Mobile Number (10 digit) *" class="w-full border p-3 rounded-lg" required>
+          <p id="mobileError" class="text-red-500 text-sm hidden">Invalid mobile number</p>
+
+          <input name="email" placeholder="Email ID (Recommended)" class="w-full border p-3 rounded-lg">
+
+          <label class="font-medium">Attending with Spouse?</label>
+          <select name="spouse" id="spouse" class="w-full border p-3 rounded-lg">
+<option>No</option>
+<option>Yes</option>
+</select>
+
+          <div id="spouseFields" class="hidden space-y-2">
+            <input name="spouseName" placeholder="Spouse Name *" class="w-full border p-3 rounded-lg">
+            <input name="spouseMobile" placeholder="Spouse Mobile *" class="w-full border p-3 rounded-lg">
+          </div>
+
+          <textarea name="address" required placeholder="Address (Lanyards and entry passes will be delivered here. Mandatory for entry & security clearance)" class="w-full border p-3 rounded-lg"></textarea>
+
+          <input name="pin" required placeholder="PIN Code *" class="w-full border p-3 rounded-lg">
+
+          <label class="font-medium">Will you be attending with children (above 15 years)?</label>
+          <select name="kids" id="kids" class="w-full border p-3 rounded-lg">
+<option>No</option>
+<option>Yes</option>
+</select>
+
+          <div id="kidsFields" class="hidden">
+            <input name="childNames" placeholder="Child Name(s) *" class="w-full border p-3 rounded-lg">
+          </div>
+
+          <input name="vehicle" required placeholder="Vehicle Number *" class="w-full border p-3 rounded-lg">
+
+          <p class="text-sm text-gray-600">
+            Vehicle details are required for security clearance at the venue.<br>
+Entry will be strictly through issued lanyards only.<br>
+This is an invite-only, limited seating event.
+          </p>
+
+          <button type="button" onclick="submitForm()" class="w-full bg-orange-600 text-white py-3 rounded-lg text-lg font-semibold">Submit Registration</button>
+
+        </form>
+
+        <!-- PROGRESS BAR -->
+        <div id="progressContainer" class="hidden mt-4">
+          <div class="w-full bg-gray-200 rounded-full h-3">
+            <div id="progressBar" class="bg-orange-600 h-3 rounded-full" style="width:0%"></div>
+          </div>
+          <p id="progressText" class="text-sm text-center mt-2">Submitting...</p>
+        </div>
+
+      </div>
+
+      <!-- LOGOS -->
+      <div class="p-6 flex justify-around items-center border-t">
+        <img src=" https://i.ibb.co/wNtswLyF/in-bh.png" alt="Entrepreneurs" class="h-12">
+        <img src="https://i.ibb.co/J9fhRM7/w-bh.png" alt="Women for Bharat" class="h-12">
+        <img src="https://i.ibb.co/60zPk5sY/bh.png" alt="We Are Bharat" class="h-12">
+      </div>
+
+    </div>
+
+    <!-- THANK YOU -->
+    <div id="thankyouPage" class="hidden bg-white p-6 rounded-2xl shadow-lg text-center">
+      <h1 class="text-3xl font-bold text-orange-600">Thank You for Registering</h1>
+      <p class="mt-3 text-gray-600 text-base">
+        Your registration has been successfully received.<br>
+Lanyards will be dispatched to your address.<br>
+Entry only via issued pass. Kindly arrive on time.
+      </p>
+
+      <hr class="my-6">
+
+      <h2 class="text-xl font-semibold mb-3">FAQ</h2>
+      <ul class="text-base text-gray-700 space-y-2 text-left">
+        <li><b>What is Vyakhyanmala 2026?</b><br>A premium invite-only leadership dialogue.</li>
+        <li><b>Who can attend?</b><br>Only invited guests.</li>
+        <li><b>Entry process?</b><br>Only via issued lanyards.</li>
+        <li><b>Security protocols?</b><br>Verification at entry.</li>
+        <li><b>Can I bring family?</b><br>Yes, if registered.</li>
+        <li><b>What to carry?</b><br>Your lanyard/pass.</li>
+      </ul>
+    </div>
+
+  </div>
+
+  <script>
+    document.getElementById("spouse").addEventListener("change", e=>{
+  spouseFields.classList.toggle("hidden", e.target.value!=="Yes")
+});
+
+document.getElementById("kids").addEventListener("change", e=>{
+  kidsFields.classList.toggle("hidden", e.target.value!=="Yes")
+});
+
+mobile.addEventListener("input", function(){
+  this.value=this.value.replace(/[^0-9]/g,'')
+});
+
+function validateMobile(m){return /^[6-9][0-9]{9}$/.test(m)}
+
+function submitForm() {
+
+  const form = document.getElementById("form");
+  const mobile = document.getElementById("mobile");
+  const mobileError = document.getElementById("mobileError");
+
+  // Validation
+  if (!/^[6-9][0-9]{9}$/.test(mobile.value)) {
+    mobileError.classList.remove("hidden");
+    return;
+  } else {
+    mobileError.classList.add("hidden");
+  }
+
+  const data = new FormData(form);
+
+  const progressContainer = document.getElementById("progressContainer");
+  const progressBar = document.getElementById("progressBar");
+  const progressText = document.getElementById("progressText");
+
+  progressContainer.classList.remove("hidden");
+
+  let progress = 0;
+  const interval = setInterval(() => {
+    progress += 10;
+    progressBar.style.width = progress + "%";
+    if (progress >= 90) clearInterval(interval);
+  }, 100);
+
+  // 🔥 IMPORTANT: yaha apna Web App URL daalo
+  const url = "https://script.google.com/macros/s/AKfycbybsJl6jp5iC-EZQReiPklpIKvGjy3qmPodFITEoL601LmBC6P4b8neBPV2F3UDVnor/exec";
+
+  fetch(url, {
+    method: "POST",
+    body: data
+  })
+  .then(res => res.json())
+  .then(response => {
+
+    clearInterval(interval);
+    progressBar.style.width = "100%";
+    progressText.innerText = "Successfully Submitted ✅";
+
+    setTimeout(() => {
+      document.getElementById("formPage").classList.add("hidden");
+      document.getElementById("thankyouPage").classList.remove("hidden");
+      window.scrollTo(0, 0);
+    }, 1000);
+
+  })
+  .catch(err => {
+    progressText.innerText = "Error submitting form ❌";
+    console.error(err);
+  });
+
+}
+  </script>
+
+</body>
+
+</html>
